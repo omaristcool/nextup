@@ -30,3 +30,4 @@ th { color: var(--muted); font-weight: 600; }
 footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 footer a { margin-right: 16px; }
 @media (max-width: 520px) { h1 { font-size: 28px; } .lead { font-size: 18px; } th, td { padding: 8px 6px; } }
+.demo { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); margin: 0 0 28px; }
